@@ -48,8 +48,9 @@ python 02_ra_nu_electrical.py
 ```
 
 ## Credits
-Year 1 summer project at Imperial College London, team of 4.
+Year 1 summer project at Imperial College London, carried out by a team of four:
+Bryan Chow, Nathan Olivar, Anson Goh, Eunbi Kang
 
-Analysis code by Bryan Chow, written with AI assistance and then reviewed and rewritten.
+The experiment was designed and run jointly. Analysis code by Bryan Chow, written with AI assistance and then reviewed and rewritten.
 
 Incropera, DeWitt, Bergman & Lavine, Fundamentals of Heat and Mass Transfer, Table A.6.
